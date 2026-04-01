@@ -45,6 +45,7 @@ class AdminPanelProvider extends PanelProvider
             ->widgets([
                 AccountWidget::class,
                 FilamentInfoWidget::class,
+                \App\Filament\Widgets\ContractGenerationChart::class,
             ])
             ->renderHook(
                 PanelsRenderHook::PAGE_END,
